@@ -105,6 +105,27 @@ async function rewriteTextFiles(dir = out) {
   }
 }
 await rewriteTextFiles();
+
+async function listFiles(dir, found = []) {
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    const absolute = path.join(dir, entry.name);
+    if (entry.isDirectory()) await listFiles(absolute, found);
+    else found.push(absolute);
+  }
+  return found;
+}
+const textFiles = (await listFiles(out)).filter(file => /\\.(html?|css|js|mjs|xml|txt)$/i.test(file));
+const searchable = (await Promise.all(textFiles.map(file => readFile(file, "utf8")))).join("\\n").toLowerCase();
+let prunedImages = 0;
+let bytesSaved = 0;
+for (const file of await listFiles(path.join(out, "assets", "img"))) {
+  const name = path.basename(file).toLowerCase();
+  if (searchable.includes(name)) continue;
+  bytesSaved += (await stat(file)).size;
+  await rm(file);
+  prunedImages++;
+}
+console.log("Removed " + prunedImages + " unreferenced images (" + (bytesSaved / 1024 / 1024).toFixed(1) + " MiB).");
 await writeFile(path.join(out, ".nojekyll"), "");
 await writeFile(path.join(out, "404.html"), '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found</title><link rel="stylesheet" href="css/styles.css"></head><body><main class="container py-5"><h1>Page not found</h1><p>The page may have moved.</p><a href="index.html">Return to the home page</a></main></body></html>');
 console.log("Prepared static Pages output: " + rendered + " rendered PHP pages; " + copied + " static resources copied. PHP sources and the yoga_app backend are not included.");
