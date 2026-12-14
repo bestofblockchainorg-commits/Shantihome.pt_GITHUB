@@ -1,3 +1,0 @@
-<span class="h3 text-white">Masaj Thai </span><span class="h3 text-white"> Formare profesională</span><br><span class="h5 text-white">Iulie 2026</span><hr class="text-white">
-<span class="h5 text-white">Nivel 1–2 🇷🇺 🇷🇴 <br> Certificare internațională <div class="col text-center"> <img src="assets/img/lotos_3.png" style="height: 40px;" alt="Funchal Yoga Madeira flower"> </div>  Stretching Thai <br> 2 zile de practică <br> pentru instructori de yoga și practicieni ai terapiilor corporale </span>
-<hr class="text-white"><span class="h5 text-white">Chișinău, Moldova 🇷🇺 🇷🇴 </span>

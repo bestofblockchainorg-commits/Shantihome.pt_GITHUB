@@ -1,4 +1,5 @@
-name: Build and deploy static site
+/opt/homebrew/Library/Homebrew/cmd/shellenv.sh: line 27: /bin/ps: Operation not permitted
+name: Deploy static site to GitHub Pages
 
 on:
   push:
@@ -24,12 +25,8 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 22
-      - name: Set up PHP for build-time static rendering
-        uses: shivammathur/setup-php@v2
-        with:
-          php-version: "8.3"
-      - name: Render public pages to static HTML
-        run: node scripts/build-static.mjs
+      - name: Prepare static site
+        run: node scripts/prepare-pages.mjs
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:

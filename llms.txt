@@ -1,3 +1,4 @@
+/opt/homebrew/Library/Homebrew/cmd/shellenv.sh: line 27: /bin/ps: Operation not permitted
 # 𝘛𝘩𝘢𝘪 𝘔𝘢𝘴𝘴𝘢𝘨𝘦 𝘚𝘤𝘩𝘰𝘰𝘭 & 𝘚𝘦𝘴𝘴𝘪𝘰𝘯𝘴 𝘢𝘯𝘥 𝘗𝘳𝘪𝘷𝘢𝘵𝘦 𝘠𝘰𝘨𝘢 𝘊𝘭𝘢𝘴𝘴𝘦𝘴 𝘪𝘯 𝘔𝘢𝘥𝘦𝘪𝘳𝘢, 𝘍𝘶𝘯𝘤𝘩𝘢𝘭.
 
 > Madeira Yoga studio in Funchal for individual, group and couple Yoga classes. Join our Yoga classes studio in Madeira Funchal city-center.
