@@ -43,8 +43,9 @@ for (const entry of await readdir(root, { withFileTypes: true })) {
   const sourcePath = path.join(root, entry.name);
   const source = await readFile(sourcePath, "utf8");
   const isDocument = /<!doctype\s+html|<html\b/i.test(source);
+  const hasPageTemplate = source.includes("pages/") && /include|require/i.test(source);
   const redirectMatch = source.match(/header\s*\(\s*["']Location:\s*([^"']+)["']/i);
-  if (!isDocument && !redirectMatch && !redirects.has(entry.name)) continue;
+  if (!isDocument && !hasPageTemplate && !redirectMatch && !redirects.has(entry.name)) continue;
 
   const route = entry.name.replace(/\.php$/i, ".html");
   let html;
