@@ -61,7 +61,7 @@
                                    <p class="text-center text-white-50 h6">PAYMENTS</p>
 <!-- <a href="https://xgarant.com/merchant/?id=rIYbw4sbsnRyYbiOhwVQvmomVW4fAvA%3D&memo=Massage|Yoga%20session" alt="Thai Massage in Madeira trustpilot reviews" target="_blank" rel="noopener"> -->
 <a href="payment_page.php" alt="Thai Massage in Madeira trustpilot reviews" target="_blank" rel="noopener"> 
- <img src="assets/img/bitcoin-accepted1.webp" width="120px" alt="Thai massage and Yoga madeira bitcoin image"></a>
+ <img src="assets/img/bitcoin-accepted.webp" width="120px" alt="Thai massage and Yoga madeira bitcoin image"></a>
  <a href="https://buy.stripe.com/aFa9AUdr04lKa7l8kRbZe01" alt="Thai Massage in Madeira trustpilot reviews" target="_blank" rel="noopener">
  <img src="assets/img/stripe1.webp" width="120px" alt="Yoga and Thai massage in madeira Stripe payments"></a>
                
