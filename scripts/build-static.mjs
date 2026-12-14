@@ -114,8 +114,9 @@ async function listFiles(dir, found = []) {
   }
   return found;
 }
-const textFiles = (await listFiles(out)).filter(file => /\\.(html?|css|js|mjs|xml|txt)$/i.test(file));
-const searchable = (await Promise.all(textFiles.map(file => readFile(file, "utf8")))).join("\\n").toLowerCase();
+const textFiles = (await listFiles(out)).filter(file => /\.(html?|css|js|mjs|xml|txt)$/i.test(file));
+if (textFiles.length === 0) throw new Error("No HTML, CSS, or JS text files found for asset-reference scanning.");
+const searchable = (await Promise.all(textFiles.map(file => readFile(file, "utf8")))).join("\n").toLowerCase();
 let prunedImages = 0;
 let bytesSaved = 0;
 for (const file of await listFiles(path.join(out, "assets", "img"))) {
