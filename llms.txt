@@ -12,21 +12,21 @@
 
 ## Main pages
 
-- [Home — Yoga and Thai Massage in Funchal](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/)
-- [Private yoga classes — English](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/private-yoga-classes-madeira_en.html)
-- [Aulas particulares de yoga — Português](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/private-yoga-classes-madeira_pt.html)
-- [Индивидуальные занятия йогой — Русский](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/private-yoga-classes-madeira_ru.html)
-- [Thai yoga massage — English](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/thai-yoga-massage-madeira_en.html)
-- [Massagem tailandesa — Português](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/thai-yoga-massage-madeira_pt.html)
-- [Тайский массаж — Русский](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/thai-yoga-massage-madeira_ru.html)
-- [Small-group yoga classes in Funchal](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/group-yoga-classes-madeira.html)
-- [Thai massage in Funchal](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/madeira-villas-retreat-massage.html)
-- [Events and workshops](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/events.html)
-- [About ShantiHome](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/about.html)
-- [Yoga articles](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/blog.html)
+- [Home — Yoga and Thai Massage in Funchal](https://shantihome.pt/)
+- [Private yoga classes — English](https://shantihome.pt/private-yoga-classes-madeira_en.html)
+- [Aulas particulares de yoga — Português](https://shantihome.pt/private-yoga-classes-madeira_pt.html)
+- [Индивидуальные занятия йогой — Русский](https://shantihome.pt/private-yoga-classes-madeira_ru.html)
+- [Thai yoga massage — English](https://shantihome.pt/thai-yoga-massage-madeira_en.html)
+- [Massagem tailandesa — Português](https://shantihome.pt/thai-yoga-massage-madeira_pt.html)
+- [Тайский массаж — Русский](https://shantihome.pt/thai-yoga-massage-madeira_ru.html)
+- [Small-group yoga classes in Funchal](https://shantihome.pt/group-yoga-classes-madeira.html)
+- [Thai massage in Funchal](https://shantihome.pt/madeira-villas-retreat-massage.html)
+- [Events and workshops](https://shantihome.pt/events.html)
+- [About ShantiHome](https://shantihome.pt/about.html)
+- [Yoga articles](https://shantihome.pt/blog.html)
 
 ## Further reading
 
-- [Yoga and pranayama articles](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/article_pranayama_in_short_madeira_yoga.html)
-- [Thai massage after a Madeira levada hike](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/article_recover_levada_hike_thai_massage.html)
-- [Yoga retreats in Madeira](https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/yogishome.html)
+- [Yoga and pranayama articles](https://shantihome.pt/article_pranayama_in_short_madeira_yoga.html)
+- [Thai massage after a Madeira levada hike](https://shantihome.pt/article_recover_levada_hike_thai_massage.html)
+- [Yoga retreats in Madeira](https://shantihome.pt/yogishome.html)
