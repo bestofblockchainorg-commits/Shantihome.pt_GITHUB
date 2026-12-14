@@ -1,24 +1,32 @@
-# 𝘛𝘩𝘢𝘪 𝘔𝘢𝘴𝘴𝘢𝘨𝘦 𝘚𝘤𝘩𝘰𝘰𝘭 & 𝘚𝘦𝘴𝘴𝘪𝘰𝘯𝘴 𝘢𝘯𝘥 𝘗𝘳𝘪𝘷𝘢𝘵𝘦 𝘠𝘰𝘨𝘢 𝘊𝘭𝘢𝘴𝘴𝘦𝘴 𝘪𝘯 𝘔𝘢𝘥𝘦𝘪𝘳𝘢, 𝘍𝘶𝘯𝘤𝘩𝘢𝘭.
+# ShantiHome — Yoga and Thai Massage in Madeira
 
-> Madeira Yoga studio in Funchal for individual, group and couple Yoga classes. Join our Yoga classes studio in Madeira Funchal city-center.
+> ShantiHome offers private and small-group Hatha yoga classes, Thai massage sessions, workshops and retreat experiences in Funchal, Madeira.
 
+## Business
 
-## Pages
-- [Yoga and Massage Services](https://shantihome.pt/): Yoga classes and Thai massage services in Madeira.
-- [Yoga Retreat Center](https://shantihome.pt/yogishome.php): Yoga retreat center in Madeira
-- [Thai Massage Madeira](https://shantihome.pt/thai-yoga-massage-madeira.php): Thai massage services and courses in Madeira.
-- [Partner Yoga Madeira](https://shantihome.pt/partner-yoga-sessions-madeira.php): Partner yoga sessions and workshops in Madeira.
-- [Private Yoga Classes](https://shantihome.pt/private-yoga-classes-madeira_ru.php): Offers private Hatha yoga classes in Funchal, Madeira.
-- [Private Yoga Classes](https://shantihome.pt/private-yoga-classes-madeira_pt.php): Offers private Hatha Yoga sessions in Funchal, Madeira.
-- [Thai Yoga Massage](https://shantihome.pt/thai-yoga-massage-madeira_pt.php): Offers Thai yoga massage services and courses in Madeira.
-- [Private Yoga Classes](https://shantihome.pt/private-yoga-classes-madeira_en.php): Offers private Hatha Yoga classes in Madeira.
-- [Shanti Home Overview](https://shantihome.pt/index.php): Offers yoga and Thai massage services in Madeira.
-- [Thai Yoga Massage](https://shantihome.pt/thai-yoga-massage-madeira_en.php): Information about Thai Yoga Massage services in Madeira
-- [Page Not Found](https://shantihome.pt/partner-yoga-sessions-madeira_pt.php): The requested URL was not found on server.
-- [Karma Yoga Explanation](https://shantihome.pt/article_karma_yoga.php): Explains Karma Yoga's role in daily life.
-- [Pranayama Overview](https://shantihome.pt/article_pranayama_in_short_madeira_yoga.php): Explains pranayama techniques and their benefits.
-- [Thai Yoga Massage](https://shantihome.pt/thai-yoga-massage-madeira_ru.php): Information about Thai yoga massage services in Madeira.
-- [Page Not Found](https://shantihome.pt/about_pt.php): The requested URL was not found.
-- [Brahma Muhurta Yoga](https://shantihome.pt/article_brahma_muhurta_madeira_yoga.php): Explains Brahma Muhurta and its benefits for yoga practice.
-- [Kundalini Yoga Overview](https://shantihome.pt/blog.php): Explains Kundalini yoga practices and sessions in Madeira.
-- [Valeria Glinca's Yoga Journey](https://shantihome.pt/about.php): Profile of Valeria Glinca's yoga and massage expertise.
+- Location: Funchal, Madeira, Portugal
+- Phone and WhatsApp: +351 931 878 513
+- Email: shantihome.pt@gmail.com
+- Languages offered on the website: English, Portuguese and Russian
+- Services described on the website: private yoga, group yoga, partner yoga, traditional and therapeutic Thai massage, massage workshops and yoga retreats
+
+## Main pages
+
+- [Home — Yoga and Thai Massage in Funchal](https://shantihome.pt/)
+- [Private yoga classes — English](https://shantihome.pt/private-yoga-classes-madeira_en.html)
+- [Aulas particulares de yoga — Português](https://shantihome.pt/private-yoga-classes-madeira_pt.html)
+- [Индивидуальные занятия йогой — Русский](https://shantihome.pt/private-yoga-classes-madeira_ru.html)
+- [Thai yoga massage — English](https://shantihome.pt/thai-yoga-massage-madeira_en.html)
+- [Massagem tailandesa — Português](https://shantihome.pt/thai-yoga-massage-madeira_pt.html)
+- [Тайский массаж — Русский](https://shantihome.pt/thai-yoga-massage-madeira_ru.html)
+- [Small-group yoga classes in Funchal](https://shantihome.pt/group-yoga-classes-madeira.html)
+- [Thai massage in Funchal](https://shantihome.pt/madeira-villas-retreat-massage.html)
+- [Events and workshops](https://shantihome.pt/events.html)
+- [About ShantiHome](https://shantihome.pt/about.html)
+- [Yoga articles](https://shantihome.pt/blog.html)
+
+## Further reading
+
+- [Yoga and pranayama articles](https://shantihome.pt/article_pranayama_in_short_madeira_yoga.html)
+- [Thai massage after a Madeira levada hike](https://shantihome.pt/article_recover_levada_hike_thai_massage.html)
+- [Yoga retreats in Madeira](https://shantihome.pt/yogishome.html)

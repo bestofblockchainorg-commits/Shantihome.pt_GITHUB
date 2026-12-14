@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
-Sitemap: https://bestofblockchainorg-commits.github.io/Shantihome.pt_GITHUB/sitemap.xml
+
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://shantihome.pt/sitemap.xml
